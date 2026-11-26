@@ -56,6 +56,24 @@ Participei do desenvolvimento em React Native/Expo, da concepção à publicaç�
 
 Construí o front-end com Micro Frontends e Atomic Design, integrando as APIs por meio de um BFF. Também participei do pipeline de qualidade e entrega.
 
+### Rods
+
+**Founder & Software Engineer · junho de 2026 – atual**
+
+Criei a Rods para desenvolver e manter produtos que uso no meu dia a dia como desenvolvedor. Cuido da arquitetura, implementação, publicação e evolução das três ferramentas.
+
+- 23/06/2026 · Rods Themes — coleção de temas para VS Code, JetBrains e Zed.
+- 02/07/2026 · Rods SDK — CLI, integração MCP e busca de contexto em repositórios para agentes de código.
+- 05/09/2026 · Rods Leet — plataforma de prática de programação com desafios, trilhas e progresso.
+
+**Principais atualizações**
+
+- 26/09/2026 · Rods SDK — adição do marketplace do plugin para Codex. [Commit](https://github.com/PedroHRFerreira/rods-sdk/commit/835f8be)
+- 01/10/2026 · Rods Leet — lições de fundamentos antes dos desafios. [Commit](https://github.com/PedroHRFerreira/rods-leet/commit/966fd38)
+- 02/10/2026 · Rods Leet — prática de JavaScript e TypeScript no navegador. [Commit](https://github.com/PedroHRFerreira/rods-leet/commit/eca1c10)
+- 21/10/2026 · Rods SDK — menus de configuração inicial e diagnósticos de planejamento. [Commit](https://github.com/PedroHRFerreira/rods-sdk/commit/764f172)
+- 24/10/2026 · Rods Themes — lançamento da versão 0.1.0. [Commit](https://github.com/PedroHRFerreira/rods-themes/commit/7d2b2e2)
+
 ### Projetos como freelancer
 
 No **ERP EMPI Autocenter**, levantei requisitos e desenvolvi uma solução para gestão de clientes, estoque e pagamentos, com Nuxt 4, Vue 3, Go/Echo/GORM e PostgreSQL. Implementei testes unitários e E2E com Vitest, Playwright e Go.
@@ -116,7 +134,7 @@ O foco é acompanhamento e planejamento; o aplicativo não executa ordens de inv
 
 ### [Rods Themes](https://github.com/PedroHRFerreira/rods-themes)
 
-Coleção de temas para VS Code e JetBrains, publicada nos marketplaces dos editores. Os temas combinam fundos escuros e cores neon inspiradas em seleções de futebol.
+Coleção de temas para VS Code, IDEs da JetBrains e Zed. As extensões para VS Code e JetBrains estão disponíveis nos respectivos marketplaces. Os temas combinam fundos escuros e cores neon inspiradas em seleções de futebol.
 
 
 ## Qualidade na prática
