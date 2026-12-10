@@ -36,7 +36,7 @@ const renderedSections = blocks.map((block, index) => {
 })
 const name = 'Pedro Henrique Rodrigues'
 const title = `${name} — Engenheiro de Software Full Stack`
-const description = `${name}, desenvolvedor Full Stack com foco em front-end. Projetos com Vue/Nuxt, React/Next.js, Go, React Native e IA.`
+const description = `${name}, engenheiro de software Full Stack com experiência em produtos web, mobile, LLMs, RAG e ferramentas de IA.`
 const origin = 'https://perfil.pedrohrferreira.com'
 const profileUrl = origin + '/'
 const personId = profileUrl + '#person'
@@ -123,7 +123,7 @@ const html = `<!doctype html>
     <section class="hero" id="inicio" aria-labelledby="nome">
       <div class="hero-copy"><p class="eyebrow"><span aria-hidden="true">✳</span> Apresentação profissional</p>
         <h1 id="nome">Pedro Henrique<br><span>Rodrigues.</span></h1>
-        <p class="hero-role">Engenheiro de Software Full Stack <span>Web, Mobile e IA</span></p>
+        <p class="hero-role">Engenheiro de Software Full Stack <span>LLMs, RAG &amp; AI Tools</span></p>
         <div class="hero-actions"><a class="button primary" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/PedroHRFerreira/PedroHRFerreira/blob/main/docs/curriculo-pedro-henrique-rodrigues.pdf">Currículo em PDF <span aria-hidden="true">↓</span></a></div>
         <a class="portfolio-link" href="https://pedrohrferreira.com/">Conheça meu portfólio <span aria-hidden="true">↗</span></a>
       </div>

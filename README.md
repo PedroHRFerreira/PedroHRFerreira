@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 900px)" srcset="./assets/profile-window-compact.svg" />
-    <img src="./assets/profile-window.svg" width="840" alt="Pedro Henrique Rodrigues · Software Engineer / Full Stack. Full Stack com foco em front-end e arquitetura. Governador Valadares, MG, Brasil. linguagens: TypeScript · Go · Python · PHP; front-end: Vue / Nuxt · React / Next.js; back-end: Node.js · FastAPI · Laravel · Echo; mobile: React Native · Expo; dados: PostgreSQL · MySQL · Redis · SQLite; qualidade &amp; infra: Vitest · Playwright · Docker · GitHub Actions; ia: LLM · RAG · MCP." />
+    <img src="./assets/profile-window.svg" width="840" alt="Pedro Henrique Rodrigues · Full Stack Software Engineer. Desenvolvimento Full Stack com LLMs, RAG e ferramentas de IA. Governador Valadares, MG, Brasil. linguagens: TypeScript · Go · Python · PHP; front-end: Vue / Nuxt · React / Next.js; back-end: Node.js · FastAPI · Laravel · Echo; mobile: React Native · Expo; dados: PostgreSQL · MySQL · Redis · SQLite; qualidade &amp; infra: Vitest · Playwright · Docker · GitHub Actions; ia: LLM · RAG · MCP." />
   </picture>
 </p>
 
@@ -17,6 +17,8 @@
   <a href="https://perfil.pedrohrferreira.com/"><strong>Apresentação profissional completa →</strong></a><br />
   <sub>Minha trajetória, experiência e projetos em um só lugar.</sub>
 </p>
+
+Engenheiro de software Full Stack com experiência em produtos web, mobile e IA. Na Braip, construí a interface do Braip Shop e desenvolvi recursos de IA para o Braip Members. Também criei o Rods SDK, com mais de 6 mil downloads no npm.
 
 ## Notas técnicas
 

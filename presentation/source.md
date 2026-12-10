@@ -1,6 +1,6 @@
 # Pedro Henrique Rodrigues
 
-**Engenheiro de Software Full Stack · Web, Mobile e IA**
+**Full Stack Software Engineer | LLMs, RAG & AI Tools**
 
 [Portfólio](https://pedrohrferreira.com/) · [GitHub](https://github.com/PedroHRFerreira) · [LinkedIn](https://www.linkedin.com/in/pedrohr-dev/) · [Currículo em PDF](https://github.com/PedroHRFerreira/PedroHRFerreira/blob/main/docs/curriculo-pedro-henrique-rodrigues.pdf)
 
@@ -10,11 +10,9 @@
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack desde março de 2023, com experiência em produtos digitais, plataformas de pagamentos e projetos próprios. Atuo da definição da arquitetura à implementação, aos testes e à evolução em produção.
+Se não existe, eu crio.
 
-Minha experiência combina interfaces com TypeScript, Vue/Nuxt e React/Next.js; APIs e microsserviços com Go, Node.js, Laravel e Python/FastAPI; e aplicações mobile com React Native e Expo. Também desenvolvo funcionalidades com IA generativa e ferramentas para melhorar o trabalho com agentes de código.
-
-Gosto de transformar problemas concretos em software claro, testável e fácil de evoluir, conectando decisões técnicas às necessidades de quem usa o produto.
+Engenheiro de software Full Stack com experiência em produtos web, mobile e IA. Na Braip, construí a interface do Braip Shop e desenvolvi recursos de IA para o Braip Members. Também criei o Rods SDK, com mais de 6 mil downloads no npm.
 
 ## Tecnologias e práticas
 
@@ -38,23 +36,23 @@ Ingressei na empresa como aprendiz em março de 2022.
 
 #### Março de 2023 – setembro de 2023 | Desenvolvedor de Aplicativos Móveis | Cargo
 
-Desenvolvi e integrei funcionalidades de um aplicativo financeiro e participei de testes, builds e publicação nas lojas.
+Desenvolvi e integrei funcionalidades de um aplicativo financeiro em React Native e Expo. Participei dos testes, da preparação das versões e da publicação. O app superou mil downloads no Google Play e três mil na App Store.
 
 #### Setembro de 2023 – atual | Engenheiro de Software | Cargo
 
-Desenvolvo interfaces, APIs e microsserviços com Vue/Nuxt, React, TypeScript, Go, Node.js e Laravel.
+Desenvolvo interfaces e serviços para a operação de vendas e pagamentos da Braip. A empresa divulga 11,5 milhões de usuários cadastrados.
 
 #### Outubro de 2025 – janeiro de 2026 | IA no Braip Members | Projeto
 
-Implementei APIs em Python/FastAPI para gestão de tutores, system prompts e integração de contexto por RAG.
+Implementei APIs em Python para configurar tutores de IA e permitir que consultassem materiais de referência ao responder (RAG).
 
-#### Outubro de 2025 – fevereiro de 2026 | App Braip v2 | Projeto
+#### Outubro de 2025 – fevereiro de 2026 | App Braip | Projeto
 
-Participei do desenvolvimento em React Native/Expo, da concepção à publicação nas lojas e à evolução em produção.
+Participei da concepção e desenvolvi funcionalidades em React Native e Expo. Acompanhei os testes, a publicação nas lojas e as melhorias após o lançamento.
 
 #### Março de 2026 – atual | Braip Shop / Live Commerce | Projeto
 
-Construí o front-end com Micro Frontends e Atomic Design, integrando as APIs por meio de um BFF. Também participei do pipeline de qualidade e entrega.
+Construí a interface da plataforma de vendas ao vivo, conectei as telas aos serviços da Braip e participei dos controles de qualidade antes da publicação.
 
 ### Rods
 
@@ -104,7 +102,7 @@ Também desenvolvi o **[site institucional da EMPI](https://github.com/PedroHRFe
 
 ### [Rods SDK](https://github.com/PedroHRFerreira/rods-sdk)
 
-Criei o Rods SDK a partir de dificuldades do trabalho com agentes de IA: recuperar contexto, organizar instruções e acompanhar o fluxo de desenvolvimento. É um framework open source em TypeScript, publicado no npm.
+Criei o Rods SDK a partir de dificuldades do trabalho com agentes de IA: recuperar contexto, organizar instruções e acompanhar o fluxo de desenvolvimento. É uma ferramenta open source em TypeScript que passou de 6 mil downloads no npm.
 
 O projeto reúne três frentes:
 
@@ -137,20 +135,9 @@ Plataforma em React e TypeScript para praticar programação com desafios, trilh
 
 Nasceu da vontade de continuar exercitando lógica, algoritmos e estruturas de dados enquanto uso IA no dia a dia. A proposta é criar espaço para entender o problema, construir uma solução e manter os fundamentos em prática. O projeto começou como uma ferramenta pessoal e foi aberto para outras pessoas usarem e enviarem feedback.
 
-### [ARCA Tracker](https://github.com/PedroHRFerreira/arca-tracker)
+### [VerdAgro](https://github.com/EcoByte-hub/VerdAgro)
 
-Aplicativo mobile para acompanhar uma carteira pela metodologia ARCA. Usa React Native/Expo e uma abordagem local-first: planejamento e carteira ficam no SQLite do aparelho.
-
-A organização separa a interface mobile, os cálculos de domínio e os serviços de integração. Essa divisão fica visível em decisões como:
-
-- Cálculos financeiros puros e contratos compartilhados em `packages/domain`.
-- Consulta de cotações por um proxy separado da aplicação.
-- Importação de documentos com leitura local, conferência e confirmação antes de gravar operações.
-- Integração bancária pessoal opcional em um serviço privado de leitura, separado das cotações públicas.
-
-O foco é acompanhamento e planejamento; o aplicativo não executa ordens de investimento.
-
-**Para explorar:** [estrutura documentada](https://github.com/PedroHRFerreira/arca-tracker#estrutura), [regras de domínio](https://github.com/PedroHRFerreira/arca-tracker/tree/main/packages/domain) e [documentação das integrações](https://github.com/PedroHRFerreira/arca-tracker/tree/main/docs).
+Projeto da equipe EcoByte, finalista do HackBrasil 2026. Implementei a consulta ao diagnóstico salvo da propriedade, a troca de mensagens nas negociações e testes automatizados da demonstração.
 
 ### [Rods Themes](https://github.com/PedroHRFerreira/rods-themes)
 
@@ -175,4 +162,4 @@ Nos meus trabalhos, qualidade aparece tanto nos testes quanto na organização d
 
 Tenho interesse em produtos com desafios de arquitetura, integração, qualidade e experiência de desenvolvimento.
 
-Para conhecer meu trabalho ou conversar sobre projetos e oportunidades: [LinkedIn](https://www.linkedin.com/in/pedrohr-dev/) · [Portfólio](https://pedrohrferreira.com/).
+Para conversar sobre projetos e desenvolvimento de software: [LinkedIn](https://www.linkedin.com/in/pedrohr-dev/) · [Portfólio](https://pedrohrferreira.com/).
