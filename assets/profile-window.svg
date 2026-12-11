@@ -19,7 +19,7 @@
 <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12">
 <rect x="36" y="207" width="93" height="27" rx="6" fill="#70efbc" fill-opacity=".09" stroke="#70efbc" stroke-opacity=".25" />
 <text x="50" y="225" fill="#91eec8">front-end</text>
-<rect x="139" y="207" width="112" height="27" rx="6" fill="#b7a1ff" fill-opacity=".09" stroke="#b7a1ff" stroke-opacity=".25" />
+<rect x="139" y="207" width="144" height="27" rx="6" fill="#b7a1ff" fill-opacity=".09" stroke="#b7a1ff" stroke-opacity=".25" />
 <text x="153" y="225" fill="#c3b0ff">IA e ferramentas</text>
 <text x="580" y="225" fill="#8795a9">// código em produção</text>
 </g>
