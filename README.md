@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 900px)" srcset="./assets/profile-window-compact.svg" />
-    <img src="./assets/profile-window.svg" width="840" alt="Pedro Henrique Rodrigues · Full Stack Software Engineer. Desenvolvimento Full Stack com LLMs, RAG e ferramentas de IA. Governador Valadares, MG, Brasil. linguagens: TypeScript · Go · Python · PHP; front-end: Vue / Nuxt · React / Next.js; back-end: Node.js · FastAPI · Laravel · Echo; mobile: React Native · Expo; dados: PostgreSQL · MySQL · Redis · SQLite; qualidade &amp; infra: Vitest · Playwright · Docker · GitHub Actions; ia: LLM · RAG · MCP." />
+    <source media="(max-width: 900px)" srcset="./assets/profile-window-compact.svg?v=2" />
+    <img src="./assets/profile-window.svg?v=2" width="840" alt="Pedro Henrique Rodrigues · Full Stack Software Engineer. Desenvolvimento Full Stack com LLMs, RAG e ferramentas de IA. Governador Valadares, MG, Brasil. linguagens: TypeScript · Go · Python · PHP; front-end: Vue / Nuxt · React / Next.js; back-end: Node.js · FastAPI · Laravel · Echo; mobile: React Native · Expo; dados: PostgreSQL · MySQL · Redis · SQLite; qualidade &amp; infra: Vitest · Playwright · Docker · GitHub Actions; ia: LLM · RAG · MCP." />
   </picture>
 </p>
 
